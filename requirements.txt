@@ -1,0 +1,5 @@
+requests>=2.28
+tqdm
+beautifulsoup4
+python-dateutil
+bs4
